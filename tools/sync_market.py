@@ -175,10 +175,15 @@ def ensure_market_release(token, tag, title, notes, files):
 
 def build_catalog(existing, plugins, source_release, market_tag):
     entries = {}
+    extra_entries = []
     if existing:
         for entry in existing.get("entries", []):
             if entry.get("id") in PLUGIN_IDS and entry.get("kind") == "plugin":
                 entries[entry["id"]] = entry
+            elif entry.get("kind") != "plugin":
+                # 非 koreplugin 条目（如 kind=vpm 的影视+模块）由人工维护，
+                # 同步时原样保留，不被每日同步刷掉。
+                extra_entries.append(entry)
     published_at = source_release.get("published_at") or ""
     for plugin in plugins:
         manifest = plugin["manifest"]
@@ -211,7 +216,7 @@ def build_catalog(existing, plugins, source_release, market_tag):
         entry["versions"].append(version)
         entry["versions"].sort(
             key=lambda v: [int(n) for n in v["version"].split(".")], reverse=True)
-    ordered = [entries[pid] for pid in PLUGIN_IDS if pid in entries]
+    ordered = [entries[pid] for pid in PLUGIN_IDS if pid in entries] + extra_entries
     return {
         "schemaVersion": 1,
         "name": "鲸落影视 JLPlay 插件市场",

@@ -12,6 +12,7 @@
 | `ssh` | SSH 管理（终端/SFTP/Docker，移植自 koreplay-plugin-sdk） |
 | `webpages` | 网页（底部导航浏览，移植自 koreplay-plugin-sdk） |
 | `demo` | 计算器 Demo |
+| `jingyu` | 鲸语（深海打宝小游戏，`kind: vpm` 影视+模块） |
 
 仅提供 `arm64-v8a` 版，与鲸落影视 arm64 本体配套。
 
@@ -52,3 +53,12 @@ https://raw.githubusercontent.com/hjdhnx/JLPlay-market/main/market/catalog.json
 的 `plugins/`，与本体同批构建封包。
 按 AGPL-3.0 分发，见 [LICENSE](LICENSE)；对应源码即上链的 fork 分支。
 本市场是鲸落影视的自有订阅源，不是 Koreplay 官方市场。
+
+## vpm 条目（kind: vpm）
+
+除 `.koreplugin` 外，目录支持影视+ VPM 模块条目：`kind` 为 `vpm`，带
+`moduleId`（模块 `module.json` 的 id）；版本项 `abi` 为 `any`、带模块
+`sdk` 版本，**不带 `guardSha256`**（不绑定本体签名/guard，模块自带签名）。
+`url` 可指向外部仓库 Release 直链。vpm 条目由人工维护，
+`tools/sync_market.py` 每日同步时会原样保留，不会被刷掉。
+客户端安装 vpm 条目时走扩展模块安装流程（校验 sha256 后按 .vpm 安装）。

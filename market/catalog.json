@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）未内置插件的自有订阅源：插件与本体同批构建、同一正式签名，仅适用于鲸落影视 arm64 版，官方 Koreplay 插件与此不互通。",
-  "updatedAt": "2026-12-27T02:02:47Z",
+  "updatedAt": "2026-12-27T05:44:46Z",
   "entries": [
     {
       "id": "ijk",
@@ -304,6 +304,26 @@
           "maxHostApi": 1,
           "publishedAt": "2026-12-27T00:20:52Z",
           "notes": "与鲸落影视 JLPlay v1.6.0-b26 同批构建，正式签名；需配套本体（guard 校验）。"
+        }
+      ]
+    },
+    {
+      "id": "jingyu",
+      "name": "鲸语",
+      "kind": "vpm",
+      "moduleId": "io.github.hjdhnx.jingyu",
+      "description": "深海打宝小游戏：四职业、60 关主线、转职天赋套装、装备强化、离线收益。影视+ VPM 模块，存档保存在本机。",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.0.1/jingyu-v1.0.1-any.vpm",
+          "size": 554411,
+          "sha256": "adc4ae47db756ac734386f7712bf1c6f73a938980f363b3081740186407634e0",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-27T04:43:00Z",
+          "notes": "影视+ VPM 模块（module.json 身份 io.github.hjdhnx.jingyu），不绑定 guard；修复模块内游戏文件读取。"
         }
       ]
     }
