@@ -495,6 +495,7 @@
       "kind": "vpm",
       "moduleId": "io.github.hjdhnx.jingyu",
       "description": "深海打宝小游戏：四职业、60 关主线、转职天赋套装、装备强化、离线收益。影视+ VPM 模块，存档保存在本机。",
+      "icon": "./icons/jingyu.png",
       "versions": [
         {
           "version": "1.0.1",
@@ -515,6 +516,7 @@
       "kind": "vpm",
       "moduleId": "io.github.hjdhnx.carnival",
       "description": "嘉年华游乐园小游戏：摩天轮、过山车、旋转木马、碰碰车、打弹珠、推币机、水果机、套圈、射气球、抓娃娃、打地鼠、投篮等15个设备，解锁经营、奖品收藏、成就与离线收益。影视+ VPM 模块，存档保存在本机。",
+      "icon": "./icons/carnival.png",
       "versions": [
         {
           "version": "1.2.0",
@@ -557,6 +559,7 @@
       "kind": "vpm",
       "moduleId": "org.local.catengine",
       "description": "猫源 Node 包引擎：内置 Node 运行时跑 CatVodOpen 猫源（index.js+index.config.js），无内置猫源包、无内置预置接口。本地包与在线包双槽位各自保存互不覆盖且同时运行：文件选择猫源选 zip 导入、文件扫描先选文件夹只扫选定文件夹（不全盘扫，记住上次文件夹，打开插件页不扫、只手动扫描）点选导入存入猫源本地，文件选择按钮在左扫描按钮在右，点播配置粘贴 index.js.md5 链接导入（支持带账号密码的链接，md5 校验通过才导入）存入猫源在线。",
+      "icon": "./icons/catengine.png",
       "versions": [
         {
           "version": "2.1.10",
@@ -577,6 +580,7 @@
       "kind": "vpm",
       "moduleId": "org.jmwpower.cctv",
       "description": "央视网页换前端 UI 显示，直播、节目单回看与片库。",
+      "icon": "./icons/cctv.png",
       "versions": [
         {
           "version": "0.1.10",
@@ -617,6 +621,7 @@
       "kind": "vpm",
       "moduleId": "org.jmwpower.duojudrama",
       "description": "短剧聚推与剧场，阅听阅读听书漫画，原著与点评。",
+      "icon": "./icons/duojudrama.png",
       "versions": [
         {
           "version": "0.1.38",
@@ -637,6 +642,7 @@
       "kind": "vpm",
       "moduleId": "org.jmwpower.duojuktv",
       "description": "沉浸式全屏横屏 KTV：自己放歌曲库 db，系统文件选择器导入 db、本地 db 选择、直链字段/本地 MV 目录/解析模板播放、常驻视频窗、原唱伴唱、升降调/均衡器、扫码点歌全屏控制台、TV 遥控。",
+      "icon": "./icons/duojuktv.png",
       "versions": [
         {
           "version": "0.2.29",
@@ -657,6 +663,7 @@
       "kind": "vpm",
       "moduleId": "org.vodplus.hiker",
       "description": "海阔小程序 Rhino 引擎与 hiker:// 站源，含自定义小程序目录、规则库、云口令导入、订阅管理、定制入口页与模块内海阔浏览器（col_type 保真渲染 + 内部页路由），供宿主小程序界面调用。",
+      "icon": "./icons/hiker.png",
       "versions": [
         {
           "version": "1.4.59",
@@ -677,6 +684,7 @@
       "kind": "vpm",
       "moduleId": "org.jmwpower.juduoxing",
       "description": "APP 化三模式：刷剧（抖音/小红书/聚推/剧场）+阅听（阅读/漫画/听书）+音乐，免登录。内置 Go 后端（端口 2577），页面在插件内打开，点推完整选集到宿主播放。自编译全面 TV UI 加固通用版：左导航+页内全屏播放阅读，32/64 位双架构，安卓 7.0+。手机装此包。",
+      "icon": "./icons/juduoxing.png",
       "versions": [
         {
           "version": "0.9.5",
@@ -697,6 +705,7 @@
       "kind": "vpm",
       "moduleId": "org.local.ktv",
       "description": "唱KTV插件版 v1.8: 点歌/原唱伴奏/手机版/扫码遥控, 与 pan-v1264 同源, 曲库共用壳 files/song.db",
+      "icon": "./icons/ktv.png",
       "versions": [
         {
           "version": "1.8",
@@ -717,6 +726,7 @@
       "kind": "vpm",
       "moduleId": "com.blanktimeline.liquidglassmusic",
       "description": "液态玻璃音乐播放器：本地曲库、咪咕/B站与导入脚本源、液态玻璃/透明磨砂/声场视域主题、全屏歌词、伴唱K歌。",
+      "icon": "./icons/liquidglassmusic.png",
       "versions": [
         {
           "version": "0.7.283",
@@ -737,6 +747,7 @@
       "kind": "vpm",
       "moduleId": "org.vodplus.mediahub",
       "description": "详情页「影评」入口打开影音资料台：资料卡、预告片、短评、影评、讨论五个标签；豆瓣与 TMDB 可切换优先级：豆瓣优先、TMDB 优先或仅 TMDB；TMDB 需在模块设置填写自己的 Key。",
+      "icon": "./icons/mediahub.png",
       "versions": [
         {
           "version": "1.4.2",
@@ -757,6 +768,7 @@
       "kind": "vpm",
       "moduleId": "org.local.mt",
       "description": "MD管理器插件版 v10.7(原MT管理器改名): 双栏文件管理/编辑器/压缩/书签/回收站/网盘, 与 pan-v1273 同源整包改名; m3u/txt/db/json/py/影视/磁力按资源管理式读取: db/json封面+分类层/结构化维度, 磁力网格多选, py借宿主Python引擎跑Spider(分类/筛选/搜索/详情选集/播放现解析, 普通py回编辑器), MD式底栏长按多选(设置-影视读取可关); Via浏览器集成: MD内抽屉浏览器折叠段(工具下面, 点开展开)全屏主页+输入网址, html文件点开Via打开(设置可关), 宿主入口只留MD管理器一个, 底栏五键后WebHome快捷键(滑动底栏第二页点开站点面板, 排py挂载键前, 设置Via浏览器段可关默认开); WebHome资源管理浏览器(默认开: MD内本地HTTP服务127.0.0.1随机端口服务端取首文档带UA。",
+      "icon": "./icons/mt.png",
       "versions": [
         {
           "version": "10.7",
@@ -777,6 +789,7 @@
       "kind": "vpm",
       "moduleId": "org.local.mt.qingxin",
       "description": "MD管理器清新版 v6.9.44 MT经典平铺版(与原版共存): 双栏文件管理/编辑器/压缩/书签/回收站/网盘; 影视读取(m3u/txt/db/json/py/磁力); Via浏览器; 底栏搜索/WebHome(关键词/网址/本地html); 菜单按钮(底部窄条菜单)/侧边栏书签; 6个主题(MT经典/清爽蓝/薄荷绿/暖阳橙/简约深色/纯净白), 设置重新分类卡片化。",
+      "icon": "./icons/mt-qingxin.png",
       "versions": [
         {
           "version": "6.9.44",
@@ -797,6 +810,7 @@
       "kind": "vpm",
       "moduleId": "org.jmwpower.musick",
       "description": "纯音乐模块：七源（酷我/酷狗/QQ/网易云/咪咕/汽水/哔哩哔哩）搜索/榜单/歌单/歌手/评论/MV，播放队列拖拽，系统媒体通知/锁屏控制，官方沉浸全屏，推壳指定起播首，本地音乐多文件夹扫描分组、歌曲下载断点续传、睡眠定时/均衡器/倍速，免登录，七平台万象解析设置（自备key，默认只有汽水开，原线不足65秒或失败才调用）；请求日志（全部对外请求徽标归类、敏感参数打码）。不接管宿主播放器。内置 Go 后端（端口 2591）。",
+      "icon": "./icons/musick.png",
       "versions": [
         {
           "version": "0.3.64",
@@ -817,6 +831,7 @@
       "kind": "vpm",
       "moduleId": "org.jmwpower.pluginmarket",
       "description": "浏览、安装、上传与评论插件，已安装一目了然。",
+      "icon": "./icons/pluginmarket.png",
       "versions": [
         {
           "version": "0.1.6",
@@ -857,6 +872,7 @@
       "kind": "vpm",
       "moduleId": "org.jmwpower.tushuguan",
       "description": "本地书架与书城，EAPI 推荐/热门、自动镜像与内置账号下载。",
+      "icon": "./icons/tushuguan.png",
       "versions": [
         {
           "version": "0.5.2",
@@ -877,6 +893,7 @@
       "kind": "vpm",
       "moduleId": "com.mickvvw.yingshixiaowanju",
       "description": "只要影视：默认百度资源，CMS/py站点排序/桌面快捷方式、下滑自动加载、自带播放模板、历史收藏删除编辑设置，打开插件局域网可被发现且对接带记忆、手机遥控带源管理（卸载/排序/清空数据），手机投屏播放链接（/cast 进自带模板）、未启动状态丸红框一直抖动、修局域网接收 bind 占用未启动、手机遥控直接控插件控件（方向移绿框焦点/确定点击/播放页媒体键，控不了其他 App），带 libxiaowanju.so 双架构；1.16.0 返回最多退到插件主UI、主UI按返回永不退出插件（删2秒再按退出、启动清旧页面栈防残留误判、goHome弹栈不被主页永真挡住）、历史/收藏带影视信息（海报+影视名+看到第几集/站点/时间/meta，点卡先记影视名补详情空标题、旧记录互补不退化只剩集名）；1.15.0 全屏钮去重只留视频右下角一个（删播放器下方控制行第二个）、返回只是返回上一页不会退出插件（子页。",
+      "icon": "./icons/yingshixiaowanju.png",
       "versions": [
         {
           "version": "1.16.0",
