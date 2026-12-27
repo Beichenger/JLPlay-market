@@ -9,6 +9,8 @@
 | `node` | Node.js 运行时 |
 | `zhuiju` | 追剧 |
 | `nodeprojects` | Node.js 项目管理器 |
+| `ssh` | SSH 管理（终端/SFTP/Docker，移植自 koreplay-plugin-sdk） |
+| `webpages` | 网页（底部导航浏览，移植自 koreplay-plugin-sdk） |
 | `demo` | 计算器 Demo |
 
 仅提供 `arm64-v8a` 版，与鲸落影视 arm64 本体配套。
@@ -44,6 +46,9 @@ https://raw.githubusercontent.com/hjdhnx/JLPlay-market/main/market/catalog.json
 ## 许可证与来源
 
 插件源自 [Koreplay](https://github.com/hjdhnx/Koreplay/tree/feat/arm64-seed-core)
-（上游 [ingriddaleusag-dotcom/Koreplay](https://github.com/ingriddaleusag-dotcom/Koreplay)），
+（上游 [ingriddaleusag-dotcom/Koreplay](https://github.com/ingriddaleusag-dotcom/Koreplay)）；
+`ssh` 与 `webpages` 源码移植自上游
+[koreplay-plugin-sdk](https://github.com/ingriddaleusag-dotcom/koreplay-plugin-sdk)
+的 `plugins/`，与本体同批构建封包。
 按 AGPL-3.0 分发，见 [LICENSE](LICENSE)；对应源码即上链的 fork 分支。
 本市场是鲸落影视的自有订阅源，不是 Koreplay 官方市场。
