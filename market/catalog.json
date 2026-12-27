@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）未内置插件的自有订阅源：插件与本体同批构建、同一正式签名，仅适用于鲸落影视 arm64 版，官方 Koreplay 插件与此不互通。",
-  "updatedAt": "2026-12-27T00:22:11Z",
+  "updatedAt": "2026-12-27T00:25:54Z",
   "entries": [
     {
       "id": "ijk",
