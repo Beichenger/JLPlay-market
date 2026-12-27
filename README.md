@@ -1,2 +1,49 @@
-# JLPlay-market
-鲸落影视 JLPlay 插件市场订阅源（未内置插件，正式签名）
+# 鲸落影视 JLPlay 插件市场
+
+鲸落影视（JLPlay，`com.hjdhnx.whalefall`）未内置插件的订阅源。鲸落影视 APK 已内置预装
+`ui`、`media3`、`java`、`quickjs`、`python` 五个插件；本市场提供其余插件，按需安装：
+
+| 插件 | 说明 |
+| --- | --- |
+| `ijk` | IJK 播放器 |
+| `node` | Node.js 运行时 |
+| `zhuiju` | 追剧 |
+| `nodeprojects` | Node.js 项目管理器 |
+| `demo` | 计算器 Demo |
+
+仅提供 `arm64-v8a` 版，与鲸落影视 arm64 本体配套。
+
+## 订阅地址
+
+在鲸落影视的插件市场里把订阅源填为：
+
+```
+https://raw.githubusercontent.com/hjdhnx/JLPlay-market/main/market/catalog.json
+```
+
+## 为什么不能用官方市场
+
+`.koreplugin` 插件包绑定宿主的正式签名证书与 `libmobile_guard.so` 的精确哈希。
+鲸落影视使用自有正式签名，官方 Koreplay 市场的插件装不上；本市场的插件与鲸落影视
+本体同批 CI 构建、同一签名，`catalog.json` 里也带了配套的 `guardSha256`，
+市场页会据此判断是否需要先升级本体。
+
+## 同步机制
+
+不需要手动搬插件。`.github/workflows/sync-market.yml` 会：
+
+- 每天 09:17（Asia/Shanghai）自动检查 [hjdhnx/Koreplay](https://github.com/hjdhnx/Koreplay)
+  的最新发行版；也可以在 Actions 页手动 `Run workflow` 立即同步（可指定源标签）。
+- 下载未内置插件，逐个校验 `plugin.json`（包名、正式签名指纹、版本、guard 一致性），
+  校验不过就中止，不发布。
+- 把插件发布到本仓库的 Release（标签 `plugins-<插件版本>`），并重新生成
+  `market/catalog.json` 提交回 `main`。旧版本条目保留，老本体仍能选到配套版本。
+
+所以鲸落影视每次发版后，市场最迟次日上午自动跟上；想立刻跟上就手动跑一次工作流。
+
+## 许可证与来源
+
+插件源自 [Koreplay](https://github.com/hjdhnx/Koreplay/tree/feat/arm64-seed-core)
+（上游 [ingriddaleusag-dotcom/Koreplay](https://github.com/ingriddaleusag-dotcom/Koreplay)），
+按 AGPL-3.0 分发，见 [LICENSE](LICENSE)；对应源码即上链的 fork 分支。
+本市场是鲸落影视的自有订阅源，不是 Koreplay 官方市场。
