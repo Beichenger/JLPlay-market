@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-27T15:11:54Z",
+  "updatedAt": "2026-12-27T15:36:27Z",
   "entries": [
     {
       "id": "ijk",
@@ -497,6 +497,17 @@
       "description": "深海打宝小游戏：四职业、60 关主线、转职天赋套装、装备强化、离线收益。影视+ VPM 模块，存档保存在本机。",
       "icon": "./icons/jingyu.png",
       "versions": [
+        {
+          "version": "1.2.2",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.2.2/jingyu-v1.2.2-any.vpm",
+          "size": 1266017,
+          "sha256": "03ab77308800e1386143fc685adf30ae5c46c38e7c6b8014ed17745480100db6",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-27T15:36:27Z",
+          "notes": "海洋图鉴资料片：48种海洋生物打死点亮图鉴加属性、未解锁问号、科普；黄金怪；深海奇遇/洗练/连击；界面显示版本号。"
+        },
         {
           "version": "1.0.3",
           "abi": "any",
