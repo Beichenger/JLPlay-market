@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-27T10:01:55Z",
+  "updatedAt": "2026-12-27T10:08:01Z",
   "entries": [
     {
       "id": "ijk",
@@ -514,8 +514,19 @@
       "name": "嘉年华",
       "kind": "vpm",
       "moduleId": "io.github.hjdhnx.carnival",
-      "description": "嘉年华游乐园小游戏：摩天轮、过山车、旋转木马、碰碰车、套圈、射气球、抓娃娃、打地鼠、投篮等12个设备，解锁经营、奖品收藏、成就与离线收益。影视+ VPM 模块，存档保存在本机。",
+      "description": "嘉年华游乐园小游戏：摩天轮、过山车、旋转木马、碰碰车、打弹珠、推币机、套圈、射气球、抓娃娃、打地鼠、投篮等14个设备，解锁经营、奖品收藏、成就与离线收益。影视+ VPM 模块，存档保存在本机。",
       "versions": [
+        {
+          "version": "1.1.0",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/carnival/releases/download/module-v1.1.0/carnival-v1.1.0-any.vpm",
+          "size": 250848,
+          "sha256": "8a0e74b7f6a78457bcee0abcb75bb1de14d0cb2889c7c5d23995d4dd2f6a6299",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-27T10:08:01Z",
+          "notes": "新增打弹珠（弹珠机）与推币机，共14个设备。"
+        },
         {
           "version": "1.0.0",
           "abi": "any",
