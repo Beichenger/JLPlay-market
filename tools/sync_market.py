@@ -39,7 +39,7 @@ APPLICATION_ID = "com.hjdhnx.whalefall"
 FORMAL_SIGNER_SHA256 = "c557d9ec07d1543f8542f5faaa9d0c4238f8400b1ab058b4829a755123f296f6"
 ABI = "arm64-v8a"
 # Plugins that are not embedded as seed packages in the APK.
-PLUGIN_IDS = ["ijk", "node", "zhuiju", "nodeprojects", "demo"]
+PLUGIN_IDS = ["ijk", "node", "zhuiju", "nodeprojects", "ssh", "webpages", "demo"]
 # Display names/descriptions for capability plugins whose manifest has none.
 DISPLAY = {
     "ijk": ("IJK 播放器", "IJK 播放引擎，未内置，按需安装。"),
