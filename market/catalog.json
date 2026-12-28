@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-28T14:22:26Z",
+  "updatedAt": "2026-12-28T15:07:10Z",
   "entries": [
     {
       "id": "ijk",
@@ -651,6 +651,17 @@
       "description": "深海打宝小游戏：四职业、60 关主线、转职天赋套装、装备强化、离线收益。影视+ VPM 模块，存档保存在本机。",
       "icon": "./icons/jingyu.png",
       "versions": [
+        {
+          "version": "1.7.5",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.7.5/jingyu-v1.7.5-any.vpm",
+          "size": 3216263,
+          "sha256": "8fea65f9afd35b39a0c9605a2e80d8174df556bd7012557df74408db178fe85e",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-28T15:07:10Z",
+          "notes": "紧急修复启动崩溃界面半残（免打扰按钮+wrap变量两处），jsdom回归零报错。"
+        },
         {
           "version": "1.7.3",
           "abi": "any",
