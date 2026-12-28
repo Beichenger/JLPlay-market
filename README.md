@@ -11,6 +11,9 @@
 | `nodeprojects` | Node.js 项目管理器 |
 | `ssh` | SSH 管理（终端/SFTP/Docker，移植自 koreplay-plugin-sdk） |
 | `webpages` | 网页（底部导航浏览，移植自 koreplay-plugin-sdk） |
+| `novel` | 小说（阅读扩展，须在「特殊源归类」加小说源） |
+| `comic` | 漫画（阅读扩展，须在「特殊源归类」加漫画源） |
+| `audio` | 听书（阅读扩展，须在「特殊源归类」加听书源） |
 | `demo` | 计算器 Demo |
 | `jingyu` | 鲸语（深海打宝小游戏，`kind: vpm` 影视+模块） |
 

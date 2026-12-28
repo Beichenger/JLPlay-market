@@ -39,7 +39,8 @@ APPLICATION_ID = "com.hjdhnx.whalefall"
 FORMAL_SIGNER_SHA256 = "c557d9ec07d1543f8542f5faaa9d0c4238f8400b1ab058b4829a755123f296f6"
 ABI = "arm64-v8a"
 # Plugins that are not embedded as seed packages in the APK.
-PLUGIN_IDS = ["ijk", "node", "zhuiju", "nodeprojects", "ssh", "webpages", "demo"]
+PLUGIN_IDS = ["ijk", "node", "zhuiju", "nodeprojects", "ssh", "webpages",
+              "novel", "comic", "audio", "demo"]
 # Display names/descriptions for capability plugins whose manifest has none.
 DISPLAY = {
     "ijk": ("IJK 播放器", "IJK 播放引擎，未内置，按需安装。"),
@@ -220,8 +221,9 @@ def build_catalog(existing, plugins, source_release, market_tag):
     return {
         "schemaVersion": 1,
         "name": "鲸落影视 JLPlay 插件市场",
-        "description": ("鲸落影视（JLPlay）未内置插件的自有订阅源：插件与本体同批构建、"
-                        "同一正式签名，仅适用于鲸落影视 arm64 版，官方 Koreplay 插件与此不互通。"),
+        "description": ("鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、"
+                        "同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块"
+                        "（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。"),
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "entries": ordered,
     }
