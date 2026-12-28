@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-28T08:01:53Z",
+  "updatedAt": "2026-12-28T12:39:49Z",
   "entries": [
     {
       "id": "ijk",
@@ -651,6 +651,17 @@
       "description": "深海打宝小游戏：四职业、60 关主线、转职天赋套装、装备强化、离线收益。影视+ VPM 模块，存档保存在本机。",
       "icon": "./icons/jingyu.png",
       "versions": [
+        {
+          "version": "1.5.0",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.5.0/jingyu-v1.5.0-any.vpm",
+          "size": 1771432,
+          "sha256": "a91e2593f11f55e88f78cee48016cb1b10b773a736a1ade8c540d15f8d3e0c69",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-28T12:39:49Z",
+          "notes": "神魔岛·龙宫资料片：80级上限、50级二次转职、55级神魔技、龙宫小队战副本、异次元裂缝数码图鉴、挑战券；含1.4.0深渊赛季词缀/七日签到/伙伴觉醒。"
+        },
         {
           "version": "1.3.1",
           "abi": "any",
