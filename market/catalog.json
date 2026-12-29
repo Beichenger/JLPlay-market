@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-28T17:19:36Z",
+  "updatedAt": "2026-12-29T00:34:09Z",
   "entries": [
     {
       "id": "ijk",
@@ -651,6 +651,17 @@
       "description": "深海打宝小游戏：四职业、60 关主线、转职天赋套装、装备强化、离线收益。影视+ VPM 模块，存档保存在本机。",
       "icon": "./icons/jingyu.png",
       "versions": [
+        {
+          "version": "1.8.5",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v1.8.5/jingyu-v1.8.5-any.vpm",
+          "size": 3217303,
+          "sha256": "7c29b2055f5e01bec235be5168d183d2b5f28ea917a92941cf7972a068305265",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-29T00:34:09Z",
+          "notes": "龙宫撤退按钮防卡死；难度封顶60关基准，满级实力+运气可通关不平推。"
+        },
         {
           "version": "1.8.2",
           "abi": "any",
