@@ -2,6 +2,17 @@
   "id": "jingyu",
   "archivedVersions": [
     {
+      "version": "2.4.0",
+      "abi": "any",
+      "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.0/jingyu-v2.4.0-any.vpm",
+      "size": 3224206,
+      "sha256": "449972d69e2103149f0ccb3b85bdf5be891516f85d1d091f5c4884970a45ef0f",
+      "minSdk": 26,
+      "sdk": 12,
+      "publishedAt": "2026-12-29T16:16:58Z",
+      "notes": "双版功能补齐。"
+    },
+    {
       "version": "2.0.23",
       "abi": "any",
       "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.23/jingyu-v2.0.23-any.vpm",
