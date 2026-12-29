@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-29T01:01:05Z",
+  "updatedAt": "2026-12-29T01:03:26Z",
   "entries": [
     {
       "id": "ijk",
@@ -652,15 +652,15 @@
       "icon": "./icons/jingyu.png",
       "versions": [
         {
-          "version": "2.0.0",
+          "version": "2.0.1",
           "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.0/jingyu-v2.0.0-any.vpm",
-          "size": 3218937,
-          "sha256": "b016b7de7c8f340b230357fb22f0ba2fa1d56349f1f6a1579f1a4ddee18fd5a0",
+          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.1/jingyu-v2.0.1-any.vpm",
+          "size": 3218946,
+          "sha256": "f14e90d81119c895c6d944397ea5a3e1f0a99f24ba40b5941e7124428bf83ae3",
           "minSdk": 26,
           "sdk": 12,
-          "publishedAt": "2026-12-29T01:01:05Z",
-          "notes": "2.0轮回：仙阶81-100、无尽魔域小队冲层、轮回15档难度。"
+          "publishedAt": "2026-12-29T01:03:26Z",
+          "notes": "修复龙宫全灭后不进下一波；含2.0轮回。"
         },
         {
           "version": "1.8.8",
