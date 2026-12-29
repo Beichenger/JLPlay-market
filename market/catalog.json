@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-29T14:41:12Z",
+  "updatedAt": "2026-12-29T14:45:05Z",
   "entries": [
     {
       "id": "ijk",
@@ -782,6 +782,17 @@
       "icon": "./icons/jingyu.png",
       "versions": [
         {
+          "version": "2.0.29",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.29/jingyu-v2.0.29-any.vpm",
+          "size": 3150244,
+          "sha256": "e6303436dbf1b3b6b43c067c671f82af6e550cae71078e7314c5aad8c0bb77cb",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-29T14:45:05Z",
+          "notes": "背景图权限修复。"
+        },
+        {
           "version": "2.0.28",
           "abi": "any",
           "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.28/jingyu-v2.0.28-any.vpm",
@@ -802,17 +813,6 @@
           "sdk": 12,
           "publishedAt": "2026-12-29T14:31:15Z",
           "notes": "战斗背景修复。"
-        },
-        {
-          "version": "2.0.26",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.0.26/jingyu-v2.0.26-any.vpm",
-          "size": 3150182,
-          "sha256": "ae4f39ddea3c3bdd4f373db833e25ed155b817e0af1b84b0db1033d47d2680a9",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-29T14:15:36Z",
-          "notes": "分离构建启动更快、buff图标。"
         }
       ]
     },
