@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-29T18:25:56Z",
+  "updatedAt": "2026-12-29T18:45:44Z",
   "entries": [
     {
       "id": "ijk",
@@ -487,6 +487,17 @@
       "icon": "./icons/carnival.png",
       "versions": [
         {
+          "version": "1.3.0",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/carnival/releases/download/module-v1.3.0/carnival-v1.3.0-any.vpm",
+          "size": 332598,
+          "sha256": "ef1efc02578b6f1756c795895a6980668f0f4932fa9ca503aff0dc46aa03d4d6",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-29T18:45:44Z",
+          "notes": "6台乘坐设施全改可玩：木马节拍/摩天轮抓拍/过山车变道/海盗船时机/鬼屋探险/烟花指挥，最高分+5新成就。"
+        },
+        {
           "version": "1.2.2",
           "abi": "any",
           "url": "https://github.com/hjdhnx/carnival/releases/download/module-v1.2.2/carnival-v1.2.2-any.vpm",
@@ -507,17 +518,6 @@
           "sdk": 12,
           "publishedAt": "2026-12-29T15:59:56Z",
           "notes": "分离文件构建（html/css/js/图片原样打包，启动更快），玩法与存档不变。"
-        },
-        {
-          "version": "1.2.0",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/carnival/releases/download/module-v1.2.0/carnival-v1.2.0-any.vpm",
-          "size": 286318,
-          "sha256": "f4696a8a9c8eb7e1d3bcb1a62b53b3d9c7e0c2ba9c8ef9f4ba4a8b5b2dcd60e4",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-27T10:19:32Z",
-          "notes": "新增水果机（经典玛丽机跑灯押注），共15个设备。"
         }
       ]
     },
