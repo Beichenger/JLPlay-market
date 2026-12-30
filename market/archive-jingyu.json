@@ -2,6 +2,17 @@
   "id": "jingyu",
   "archivedVersions": [
     {
+      "version": "2.5.1",
+      "abi": "any",
+      "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.5.1/jingyu-v2.5.1-any.vpm",
+      "size": 4746664,
+      "sha256": "121c75750a7f5e30051efded4a471de9beb9bbb334fe9f70b6994afdddd674c7",
+      "minSdk": 26,
+      "sdk": 12,
+      "publishedAt": "2026-12-30T04:57:20Z",
+      "notes": "终焉之战：轮回前必须打过魔化鲸鱼娘·女魔头（70%召唤先清召唤、40%狂暴、10%无敌后虚弱承伤+50%，魅惑可定海打断，首胜珍珠潮晶+当档上限传说装备，失败无惩罚）；含装备等级随轮回档成长（普通档Lv100→混沌5 Lv500）。与空间同版，老档延续。"
+    },
+    {
       "version": "2.4.9",
       "abi": "any",
       "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.9/jingyu-v2.4.9-any.vpm",
