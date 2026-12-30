@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-30T14:15:30Z",
+  "updatedAt": "2026-12-30T14:19:45Z",
   "entries": [
     {
       "id": "ijk",
@@ -648,6 +648,27 @@
           "sdk": 12,
           "publishedAt": "2026-12-29T15:59:56Z",
           "notes": "分离文件构建（html/css/js/图片原样打包，启动更快），玩法与存档不变。"
+        }
+      ]
+    },
+    {
+      "id": "yeyujianghu",
+      "name": "夜雨江湖",
+      "kind": "vpm",
+      "moduleId": "com.yeyujianghu.game",
+      "description": "中国传统武侠竖屏文字刷宝游戏（北城工作室，删档内测）：序章·青溪村→洛阳风云→江南烟雨→塞北黄沙→苗疆毒雾→终章·京城夜雨/华山论剑，91个主线/支线/门派/随机/抉择任务、83个场景、76名人物、15名可入队伙伴（5条情感线、好感五档）、华山/丐帮/峨眉/唐门/五毒等门派武学与技能构筑、83种敌人、装备刷取与打造、9首场景BGM。影视+ VPM模块，竖屏游玩；删档内测后续更新可能清档，导入后如闪退请重启鲸落影视再进入。",
+      "icon": "./icons/yeyujianghu.png",
+      "versions": [
+        {
+          "version": "1.7.9",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261230/yeyujianghu-v1.7.9-any.vpm",
+          "size": 15762899,
+          "sha256": "959fbccaa52ddc16441950b10be470d0eedea42c82d1b9652c6091bef934ba82",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-30T14:17:52Z",
+          "notes": "首上架鲸落市场 v1.7.9：武侠竖屏文字刷宝，六章剧情（青溪村到华山论剑）、15名可入队伙伴、门派武学与刷装构筑。VPM模块（com.yeyujianghu.game，北城工作室），不绑定guard，安装走VPM验签与信任确认；删档内测，导入闪退重启宿主再进。"
         }
       ]
     },
