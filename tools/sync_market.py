@@ -11,7 +11,8 @@ build as the host APK.  This script therefore:
 2. downloads the non-seed arm64 plugins and verifies each plugin.json
    (applicationId, formal signer, plugin id/version, shared guard hash),
 3. publishes them as assets of a release in this market repository
-   (tag plugins-<pluginVersion>), and
+   (tag plugins-b<build>; market plugins carry independent versions,
+   only bumped when their code changes), and
 4. regenerates market/catalog.json (schemaVersion 1), keeping older plugin
    versions so hosts on an older build can still pick a compatible one.
 
@@ -225,6 +226,10 @@ def build_catalog(existing, plugins, source_release, market_tag):
                         "同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块"
                         "（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。"),
         "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "mirrors": [
+            {"name": "GH Proxy · com", "prefix": "https://gh-proxy.com/"},
+            {"name": "GH Proxy · org", "prefix": "https://gh-proxy.org/"},
+        ],
         "entries": ordered,
     }
 
@@ -261,12 +266,14 @@ def main():
         plugins.append({"path": dest, "size": size, "sha256": sha, "manifest": manifest})
         print(f"verified {asset['name']} v{manifest['pluginVersion']} sha256={sha[:12]}...")
 
-    versions = {p["manifest"]["pluginVersion"] for p in plugins}
+    # Market plugins carry independent versions (only bumped when their code
+    # changes), so versions may differ within one batch; the shared guard
+    # hash is what binds them to the same host build.
     guards = {p["manifest"]["guardSha256"] for p in plugins}
-    if len(versions) != 1 or len(guards) != 1:
-        raise SystemExit(f"plugins are not from one batch: versions={versions} guards={guards}")
-    plugin_version = versions.pop()
-    market_tag = f"plugins-{plugin_version}"
+    if len(guards) != 1:
+        raise SystemExit(f"plugins are not from one batch: guards={guards}")
+    build = re.fullmatch(r"v(.+)-b(\d+)", release["tag_name"]).group(2)
+    market_tag = f"plugins-b{build}"
 
     sums = workdir / "SHA256SUMS.txt"
     sums.write_text("".join(f"{p['sha256']}  {p['path'].name}\n" for p in plugins))
@@ -276,7 +283,7 @@ def main():
               f"{len(plugins)} plugins + SHA256SUMS.txt")
     else:
         notes = (
-            f"鲸落影视 JLPlay 未内置插件 {plugin_version}，与本体 "
+            f"鲸落影视 JLPlay 未内置插件（b{build} 批次），与本体 "
             f"[{release['tag_name']}](https://github.com/{SOURCE_REPO}/releases/tag/{release['tag_name']}) "
             "同批构建、同一正式签名（guard 绑定配套本体）。\n\n"
             "订阅地址：`https://raw.githubusercontent.com/"
@@ -285,7 +292,7 @@ def main():
             f"https://github.com/{SOURCE_REPO}/tree/feat/arm64-seed-core 。非 Koreplay 官方市场。"
         )
         ensure_market_release(token, market_tag,
-                              f"JLPlay 插件 {plugin_version}", notes,
+                              f"JLPlay 插件 b{build}", notes,
                               [p["path"] for p in plugins] + [sums])
 
     catalog_path = Path(args.catalog)
