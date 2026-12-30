@@ -2,6 +2,17 @@
   "id": "jingyu",
   "archivedVersions": [
     {
+      "version": "2.4.3",
+      "abi": "any",
+      "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.3/jingyu-v2.4.3-any.vpm",
+      "size": 4672763,
+      "sha256": "19864f5315b59919a262db8fd23a3dd570c485666c6c7e2e6842543d79d3b637",
+      "minSdk": 26,
+      "sdk": 12,
+      "publishedAt": "2026-12-29T16:48:20Z",
+      "notes": "CI切换完成：VPM包真正换React产物与空间同源同版，原生JS下线，玩法不变老档延续。"
+    },
+    {
       "version": "2.4.2",
       "abi": "any",
       "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.2/jingyu-v2.4.2-any.vpm",
