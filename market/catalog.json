@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-30T14:45:05Z",
+  "updatedAt": "2026-12-30T16:05:42Z",
   "entries": [
     {
       "id": "ijk",
@@ -789,6 +789,17 @@
       "description": "中国传统武侠竖屏文字刷宝游戏（北城工作室，删档内测）：序章·青溪村→洛阳风云→江南烟雨→塞北黄沙→苗疆毒雾→终章·京城夜雨/华山论剑，91个主线/支线/门派/随机/抉择任务、83个场景、76名人物、15名可入队伙伴（5条情感线、好感五档）、华山/丐帮/峨眉/唐门/五毒等门派武学与技能构筑、83种敌人、装备刷取与打造、9首场景BGM。影视+ VPM模块，竖屏游玩；删档内测后续更新可能清档，导入后如闪退请重启鲸落影视再进入。",
       "icon": "./icons/yeyujianghu.png",
       "versions": [
+        {
+          "version": "1.7.10",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/vpm-20261231/yeyujianghu-v1.7.10-any.vpm",
+          "size": 16104666,
+          "sha256": "a745056fe1f14109fbdeb4ea79531161acb975c4778c992a6b76ae77aef79f7f",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-30T16:04:31Z",
+          "notes": "v1.7.10：作者补上包内图标（assets/module-icon.png，金剑满月），已安装列表与桌面入口直接显示游戏图标，不再依赖宿主市场图标兜底；与 v1.7.9 同签名可直接升级。删档内测，导入闪退重启宿主再进。"
+        },
         {
           "version": "1.7.9",
           "abi": "any",
