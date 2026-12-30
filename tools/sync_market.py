@@ -16,7 +16,8 @@ build as the host APK.  This script therefore:
 4. regenerates market/catalog.json (schemaVersion 1), keeping older plugin
    versions so hosts on an older build can still pick a compatible one.
 
-Run by .github/workflows/sync-market.yml on a schedule, on manual dispatch,
+The catalog carries gh-proxy mirrors so large plugins can be fetched
+through an accelerated line.  Run by .github/workflows/sync-market.yml on a schedule, on manual dispatch,
 and when the sync tooling itself changes.  GITHUB_TOKEN needs contents:write
 on this repository only; the source repository is public.
 """
