@@ -2,6 +2,17 @@
   "id": "jingyu",
   "archivedVersions": [
     {
+      "version": "2.4.7",
+      "abi": "any",
+      "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.7/jingyu-v2.4.7-any.vpm",
+      "size": 4672882,
+      "sha256": "ff68ba63ed77acac92fba28580b27a66fb51cc8390c47bdfeddd19dcfce09163",
+      "minSdk": 26,
+      "sdk": 12,
+      "publishedAt": "2026-12-29T18:09:40Z",
+      "notes": "事件扣金币性价比修复，金币不再越刷越少（商人强化石包33.79B→861M）；含v2.4.6吸顶栏不再压住舞台顶部。与空间同版，老档延续。"
+    },
+    {
       "version": "2.4.5",
       "abi": "any",
       "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.5/jingyu-v2.4.5-any.vpm",
