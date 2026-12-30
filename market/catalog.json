@@ -2,7 +2,17 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-30T16:05:42Z",
+  "updatedAt": "2026-12-30T16:08:51Z",
+  "mirrors": [
+    {
+      "name": "GH Proxy · com",
+      "prefix": "https://gh-proxy.com/"
+    },
+    {
+      "name": "GH Proxy · org",
+      "prefix": "https://gh-proxy.org/"
+    }
+  ],
   "entries": [
     {
       "id": "ijk",
@@ -13,15 +23,15 @@
         {
           "version": "1.0.43",
           "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.43/ijk-arm64-v8a.koreplugin",
-          "size": 6253115,
-          "sha256": "c6a2102e1888cbedb50b47f6f048a77f88fede08b0c3e1d4557a00c9093e2180",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-b44/ijk-arm64-v8a.koreplugin",
+          "size": 6253116,
+          "sha256": "5d873a0647970b60778b9007a02b75253a457f3616830e44095ffc096864cef3",
           "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "publishedAt": "2026-12-30T14:43:08Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b43 同批构建，正式签名；需配套本体（guard 校验）。"
+          "publishedAt": "2026-12-30T16:02:19Z",
+          "notes": "与鲸落影视 JLPlay v2.0.0-b44 同批构建，正式签名；需配套本体（guard 校验）。"
         },
         {
           "version": "1.0.42",
@@ -86,15 +96,15 @@
         {
           "version": "1.0.43",
           "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.43/node-arm64-v8a.koreplugin",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-b44/node-arm64-v8a.koreplugin",
           "size": 37245492,
-          "sha256": "af219b27f1f0936f589a32f5a716295909430848bc78180f9e7e380128a8844d",
+          "sha256": "c5c04c781c77b2f7e0e9478cc60dfbe77644bf3b33a4c5f6b4ea963b9f6b6e7c",
           "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "publishedAt": "2026-12-30T14:43:08Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b43 同批构建，正式签名；需配套本体（guard 校验）。"
+          "publishedAt": "2026-12-30T16:02:19Z",
+          "notes": "与鲸落影视 JLPlay v2.0.0-b44 同批构建，正式签名；需配套本体（guard 校验）。"
         },
         {
           "version": "1.0.42",
@@ -156,6 +166,19 @@
       "kind": "plugin",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "versions": [
+        {
+          "version": "1.0.44",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-b44/zhuiju-arm64-v8a.koreplugin",
+          "size": 660144,
+          "sha256": "f7e360d248d528e48a446751849ecfd560a71b992acb28e664ec02079a4446af",
+          "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "publishedAt": "2026-12-30T16:02:19Z",
+          "notes": "与鲸落影视 JLPlay v2.0.0-b44 同批构建，正式签名；需配套本体（guard 校验）。"
+        },
         {
           "version": "1.0.43",
           "abi": "arm64-v8a",
@@ -229,6 +252,19 @@
       "kind": "plugin",
       "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
       "versions": [
+        {
+          "version": "1.0.44",
+          "abi": "arm64-v8a",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-b44/nodeprojects-arm64-v8a.koreplugin",
+          "size": 228195,
+          "sha256": "ac239083170c19504eafaf6946b95feb155ac94d909ccd8a178d2f2d4f119173",
+          "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "publishedAt": "2026-12-30T16:02:19Z",
+          "notes": "与鲸落影视 JLPlay v2.0.0-b44 同批构建，正式签名；需配套本体（guard 校验）。"
+        },
         {
           "version": "1.0.43",
           "abi": "arm64-v8a",
@@ -305,15 +341,15 @@
         {
           "version": "1.0.43",
           "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.43/ssh-arm64-v8a.koreplugin",
-          "size": 633428,
-          "sha256": "8c70cd103a01d16a115005bbe121490b2709d40f5cc5e192a3efa904480b330c",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-b44/ssh-arm64-v8a.koreplugin",
+          "size": 633429,
+          "sha256": "cba8db7a9c4e1adaa3003e096f93941997c9595a31cb5c295d161902dd1fe2cd",
           "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "publishedAt": "2026-12-30T14:43:08Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b43 同批构建，正式签名；需配套本体（guard 校验）。"
+          "publishedAt": "2026-12-30T16:02:19Z",
+          "notes": "与鲸落影视 JLPlay v2.0.0-b44 同批构建，正式签名；需配套本体（guard 校验）。"
         },
         {
           "version": "1.0.42",
@@ -378,15 +414,15 @@
         {
           "version": "1.0.43",
           "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.43/webpages-arm64-v8a.koreplugin",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-b44/webpages-arm64-v8a.koreplugin",
           "size": 112726,
-          "sha256": "e929e51e16547fd2bc2ab096da45fffa65abc215b7bde3ffb7d4abb0afa137d3",
+          "sha256": "3111dfa85538b8601427fb9ea3594755e20fdc4ecbcd258b148c3c8e8513fb09",
           "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "publishedAt": "2026-12-30T14:43:08Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b43 同批构建，正式签名；需配套本体（guard 校验）。"
+          "publishedAt": "2026-12-30T16:02:19Z",
+          "notes": "与鲸落影视 JLPlay v2.0.0-b44 同批构建，正式签名；需配套本体（guard 校验）。"
         },
         {
           "version": "1.0.42",
@@ -451,15 +487,15 @@
         {
           "version": "1.0.43",
           "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.43/novel-arm64-v8a.koreplugin",
-          "size": 253944,
-          "sha256": "569e48504a63c583d5f8d664afc68e67d40fb1a4a48c2fe6c192dae85a9da31f",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-b44/novel-arm64-v8a.koreplugin",
+          "size": 253943,
+          "sha256": "75f0e6f2a646f16df155622c52aa057d7a52a1e022d198d5a10310f8774075e5",
           "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "publishedAt": "2026-12-30T14:43:08Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b43 同批构建，正式签名；需配套本体（guard 校验）。"
+          "publishedAt": "2026-12-30T16:02:19Z",
+          "notes": "与鲸落影视 JLPlay v2.0.0-b44 同批构建，正式签名；需配套本体（guard 校验）。"
         },
         {
           "version": "1.0.42",
@@ -511,15 +547,15 @@
         {
           "version": "1.0.43",
           "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.43/comic-arm64-v8a.koreplugin",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-b44/comic-arm64-v8a.koreplugin",
           "size": 217616,
-          "sha256": "cddfe730d3aecdcd2316b32d2cd99c2ab0da6ebd2abadd3bd0d85bde13e92797",
+          "sha256": "efefdf14be06be19d6d971c214535c143023970d0c0d7cb1c2f9e69299a844ed",
           "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "publishedAt": "2026-12-30T14:43:08Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b43 同批构建，正式签名；需配套本体（guard 校验）。"
+          "publishedAt": "2026-12-30T16:02:19Z",
+          "notes": "与鲸落影视 JLPlay v2.0.0-b44 同批构建，正式签名；需配套本体（guard 校验）。"
         },
         {
           "version": "1.0.42",
@@ -571,15 +607,15 @@
         {
           "version": "1.0.43",
           "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.43/audio-arm64-v8a.koreplugin",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-b44/audio-arm64-v8a.koreplugin",
           "size": 194761,
-          "sha256": "935e5b4bd83491cf38409eb3fb3a47ad72b4a63def8c272e040c24674b405346",
+          "sha256": "2e8d1508af8880cc706910f28185deb1b41446ef8961ed2828b481785d1c0931",
           "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "publishedAt": "2026-12-30T14:43:08Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b43 同批构建，正式签名；需配套本体（guard 校验）。"
+          "publishedAt": "2026-12-30T16:02:19Z",
+          "notes": "与鲸落影视 JLPlay v2.0.0-b44 同批构建，正式签名；需配套本体（guard 校验）。"
         },
         {
           "version": "1.0.42",
@@ -631,15 +667,15 @@
         {
           "version": "1.0.43",
           "abi": "arm64-v8a",
-          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-1.0.43/demo-arm64-v8a.koreplugin",
-          "size": 66683,
-          "sha256": "3bc55ace53d1339d59be5736ce721ebdb2d2e26762a7ac2f9155258b29b767f4",
+          "url": "https://github.com/hjdhnx/JLPlay-market/releases/download/plugins-b44/demo-arm64-v8a.koreplugin",
+          "size": 66682,
+          "sha256": "f76472560983515c0b7eb02dd2b48ae625e5c29bafafe672e9a7794f359ad0e3",
           "guardSha256": "4dcd38a1524b92d9dac9bf9368e5fe4bba1250cbf7880b79e9213b61b1a97ba1",
           "minSdk": 26,
           "minHostApi": 1,
           "maxHostApi": 1,
-          "publishedAt": "2026-12-30T14:43:08Z",
-          "notes": "与鲸落影视 JLPlay v2.0.0-b43 同批构建，正式签名；需配套本体（guard 校验）。"
+          "publishedAt": "2026-12-30T16:02:19Z",
+          "notes": "与鲸落影视 JLPlay v2.0.0-b44 同批构建，正式签名；需配套本体（guard 校验）。"
         },
         {
           "version": "1.0.42",
