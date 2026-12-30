@@ -2,6 +2,17 @@
   "id": "jingyu",
   "archivedVersions": [
     {
+      "version": "2.4.8",
+      "abi": "any",
+      "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.8/jingyu-v2.4.8-any.vpm",
+      "size": 4674173,
+      "sha256": "d0150386b12f717b99365e2e3e8ca256a4f5f14b38b3ff9ef3cd0d5951562f93",
+      "minSdk": 26,
+      "sdk": 12,
+      "publishedAt": "2026-12-30T00:31:16Z",
+      "notes": "背包扩容40→100，神器可手动卖/分解+一键清重复神器（38件龙王戟一次清），锁关常显关闭按钮一键回最高关。与空间同版，老档延续。"
+    },
+    {
       "version": "2.4.7",
       "abi": "any",
       "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.7/jingyu-v2.4.7-any.vpm",

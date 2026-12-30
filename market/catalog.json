@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-30T05:02:59Z",
+  "updatedAt": "2026-12-30T05:41:15Z",
   "entries": [
     {
       "id": "ijk",
@@ -444,6 +444,17 @@
       "icon": "./icons/jingyu.png",
       "versions": [
         {
+          "version": "2.5.3",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.5.3/jingyu-v2.5.3-any.vpm",
+          "size": 4747992,
+          "sha256": "a4d6c3a84d47090eb5f682798c5f8fa6a1d456ae62a31f6358b1333e035c6301",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-30T05:40:47Z",
+          "notes": "试玩打磨：悬赏图鉴题口径纠正（不可能图鉴题自动换题）、终焉无敌期自动转火召唤/魅惑中禁用定海与文案一致、切关不再重随黄金怪、换伙伴不缩短冷却、轮回保留龙珠精华与当日龙宫次数、存档清洗补强；含v2.5.2打磨修复（终焉胜利结算修复、牧师加强、一键穿戴神器优先）。与空间同版，老档延续。"
+        },
+        {
           "version": "2.5.1",
           "abi": "any",
           "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.5.1/jingyu-v2.5.1-any.vpm",
@@ -464,17 +475,6 @@
           "sdk": 12,
           "publishedAt": "2026-12-30T00:52:59Z",
           "notes": "锁关按钮舞台下方整行常显（最高关可主动锁关刷怪不推进）；修复金币上限卡20亿深渊金币被砍，轮回不丢金币。与空间同版，老档延续。"
-        },
-        {
-          "version": "2.4.8",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.8/jingyu-v2.4.8-any.vpm",
-          "size": 4674173,
-          "sha256": "d0150386b12f717b99365e2e3e8ca256a4f5f14b38b3ff9ef3cd0d5951562f93",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-30T00:31:16Z",
-          "notes": "背包扩容40→100，神器可手动卖/分解+一键清重复神器（38件龙王戟一次清），锁关常显关闭按钮一键回最高关。与空间同版，老档延续。"
         }
       ]
     },
