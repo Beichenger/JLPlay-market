@@ -2,6 +2,17 @@
   "id": "jingyu",
   "archivedVersions": [
     {
+      "version": "2.4.5",
+      "abi": "any",
+      "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.5/jingyu-v2.4.5-any.vpm",
+      "size": 4672834,
+      "sha256": "fb3cf273a65d8a759683f93b6f05a32cb92c590a9dcb0360cab747307cd8af63",
+      "minSdk": 26,
+      "sdk": 12,
+      "publishedAt": "2026-12-29T17:47:38Z",
+      "notes": "战斗舞台单位重排界面不再混乱，含v2.4.4顶栏统计行吸顶固定；与空间同版，玩法不变老档延续。"
+    },
+    {
       "version": "2.4.3",
       "abi": "any",
       "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.3/jingyu-v2.4.3-any.vpm",
