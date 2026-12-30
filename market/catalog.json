@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "鲸落影视 JLPlay 插件市场",
   "description": "鲸落影视（JLPlay）自有插件市场订阅源：未内置 koreplugin 插件与本体同批构建、同一正式签名（仅适用于鲸落影视 arm64 版）；kind=vpm 条目为 VPM 模块（自带签名，安装时走 VPM 验签与信任确认，不绑定 guard）。",
-  "updatedAt": "2026-12-30T07:52:55Z",
+  "updatedAt": "2026-12-30T14:15:30Z",
   "entries": [
     {
       "id": "ijk",
@@ -570,9 +570,20 @@
       "name": "鲸语",
       "kind": "vpm",
       "moduleId": "io.github.hjdhnx.jingyu",
-      "description": "深海打宝小游戏：四职业、60关主线+无尽深渊、龙宫小队战、终焉之战轮回门槛Boss、装备等级随轮回成长、离线收益。影视+ VPM 模块，存档保存在本机。",
+      "description": "深海打宝小游戏：四职业、60关主线+无尽深渊、龙宫小队战、终焉之战轮回门槛Boss、装备等级随轮回成长、跨年活动《跨海迎新》、游戏内公告、离线收益。影视+ VPM 模块，存档保存在本机。",
       "icon": "./icons/jingyu.png",
       "versions": [
+        {
+          "version": "2.5.4",
+          "abi": "any",
+          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.5.4/jingyu-v2.5.4-any.vpm",
+          "size": 4887800,
+          "sha256": "d5e2e19e9c0756c4b1d59f5a87c91b99a195d75282a3fff8ff14f764a3ab0788",
+          "minSdk": 26,
+          "sdk": 12,
+          "publishedAt": "2026-12-30T14:15:04Z",
+          "notes": "跨海迎新：跨年活动12月31日至1月3日每日3目标（击杀88/精英Boss3/奇遇2，免打扰跳过奇遇也计数）+每日登录礼（珍珠8+伙伴碎片4），4天全勤珍珠约152、碎片约40，任意1天全完成解锁纪念成就【跨海迎新】，主界面顶部活动横幅入口常显（12月30日预告、过期自动隐藏）；游戏内公告顶部按钮未读红点+新版本首次弹窗（含活动宣传图）；背包锁定装备全部排最前，其余按战力从高到低。与空间同版，老档延续。"
+        },
         {
           "version": "2.5.3",
           "abi": "any",
@@ -594,17 +605,6 @@
           "sdk": 12,
           "publishedAt": "2026-12-30T04:57:20Z",
           "notes": "终焉之战：轮回前必须打过魔化鲸鱼娘·女魔头（70%召唤先清召唤、40%狂暴、10%无敌后虚弱承伤+50%，魅惑可定海打断，首胜珍珠潮晶+当档上限传说装备，失败无惩罚）；含装备等级随轮回档成长（普通档Lv100→混沌5 Lv500）。与空间同版，老档延续。"
-        },
-        {
-          "version": "2.4.9",
-          "abi": "any",
-          "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.9/jingyu-v2.4.9-any.vpm",
-          "size": 4674740,
-          "sha256": "cd4698667d21e2de86173dfcd9d062bddce04c15be8f9eb9c0b74743f12a792c",
-          "minSdk": 26,
-          "sdk": 12,
-          "publishedAt": "2026-12-30T00:52:59Z",
-          "notes": "锁关按钮舞台下方整行常显（最高关可主动锁关刷怪不推进）；修复金币上限卡20亿深渊金币被砍，轮回不丢金币。与空间同版，老档延续。"
         }
       ]
     },

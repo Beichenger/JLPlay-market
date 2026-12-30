@@ -2,6 +2,17 @@
   "id": "jingyu",
   "archivedVersions": [
     {
+      "version": "2.4.9",
+      "abi": "any",
+      "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.9/jingyu-v2.4.9-any.vpm",
+      "size": 4674740,
+      "sha256": "cd4698667d21e2de86173dfcd9d062bddce04c15be8f9eb9c0b74743f12a792c",
+      "minSdk": 26,
+      "sdk": 12,
+      "publishedAt": "2026-12-30T00:52:59Z",
+      "notes": "锁关按钮舞台下方整行常显（最高关可主动锁关刷怪不推进）；修复金币上限卡20亿深渊金币被砍，轮回不丢金币。与空间同版，老档延续。"
+    },
+    {
       "version": "2.4.8",
       "abi": "any",
       "url": "https://github.com/hjdhnx/jingyu/releases/download/module-v2.4.8/jingyu-v2.4.8-any.vpm",
